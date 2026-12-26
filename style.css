@@ -1,0 +1,6 @@
+html{scroll-behavior:smooth}
+.field{width:100%;border:1px solid #b9b5a8;padding:10px 12px;background:#fff;color:#141414}
+.btn{display:inline-block;background:#6E1F2C;color:#fff;font-weight:700;padding:13px 28px}
+.btn:hover{background:#4d141e}
+:focus-visible{outline:3px solid #8a8f95;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

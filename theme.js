@@ -1,0 +1,1 @@
+tailwind.config={theme:{extend:{colors:{paper:'#F2F2F2',stone:'#DEDFE0',wine:'#6E1F2C',ink:'#141414',steel:'#4A4F55'},fontFamily:{head:['"Archivo Black"','sans-serif'],sans:['Archivo','sans-serif']}}}};
